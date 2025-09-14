@@ -1,0 +1,9 @@
+data/
+*.mp4
+*.jpg
+*.jpeg
+*.png
+__pycache__/
+*.ipynb_checkpoints
+.env
+.aws/
